@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LostDesk / Campus</title>
+<link rel="stylesheet" href="style.css">
+<header><b>✳ LostDesk</b><span>ASTANA / CAMPUS</span></header>
+<main>
+<section>
+<h1>Lost &amp; found</h1>
+<p>Check the board before you leave campus.</p>
+<label>Search by item or location<input id="search" type="search" placeholder="Try keys or library"></label>
+<button id="refresh">Refresh</button>
+<p id="message" role="alert"></p>
+<div id="list"></div>
+</section>
+<form id="post">
+<h2 id="heading">Post a notice</h2>
+<label>Status<select name="type"><option value="lost">Lost</option><option value="found">Found</option></select></label>
+<label>Item<input name="title" placeholder="Blue notebook" maxlength="80" required></label>
+<label>Location<input name="place" placeholder="Library, floor 2" maxlength="80" required></label>
+<label>Contact<input name="contact" placeholder="@campus_handle" maxlength="80" required></label>
+<button>Save notice</button>
+<button type="button" id="cancel" hidden>Cancel edit</button>
+</form>
+</main>
+<script src="app.js"></script>
+</html>
